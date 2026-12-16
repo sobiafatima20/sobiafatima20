@@ -44,11 +44,9 @@ I enjoy turning ideas into practical solutions through clean code, creative inte
 
 Interested in AI technologies, intelligent applications, automation, and exploring Agentic AI.
 
-### 🗄️ Databases & Programming
+### 🗄️ Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![DotNET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ### 🛠️ Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -64,7 +62,6 @@ Interested in AI technologies, intelligent applications, automation, and explori
 | [Weather Data Dashboard](https://github.com/sobiafatima20/Weather_data_Dashboard) | Interactive dashboard for exploring and analyzing weather data. | Python, Pandas, Streamlit, Plotly |
 | [E-Commerce Dashboard](https://github.com/sobiafatima20/E-Commerce-Dashboard) | E-commerce data analysis and interactive visualizations. | Python, Pandas, Streamlit |
 | [FEM HACK](https://github.com/sobiafatima20/FEM_HACK) | Data cleaning, preprocessing, and interactive dashboard project. | Python, Pandas, Streamlit |
-| [React Native Signup Login Form](https://github.com/sobiafatima20/React-Native-Signup-Login-Form) | Signup and login interface built with React Native. | React Native, JavaScript |
 
 ---
 
